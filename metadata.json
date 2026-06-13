@@ -1,0 +1,6 @@
+{
+  "name": "Spark Restaurant & Cafe",
+  "description": "A modern, premium digital experience for Spark Restaurant & Cafe, featuring menu highlights, real Google Maps reviews, study area booking, and interactive WhatsApp reservation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
